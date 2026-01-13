@@ -1,1 +1,2 @@
 Tiffany Gorseth
+gorsetht@oregonstate.edu
