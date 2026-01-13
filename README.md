@@ -1,2 +1,1 @@
 Tiffany Gorseth
-1920
